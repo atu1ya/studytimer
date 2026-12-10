@@ -1,6 +1,244 @@
 {
-  "updatedAt": "2026-12-09T18:56:53.966Z",
+  "updatedAt": "2026-12-10T20:52:03.061Z",
   "sets": [
+    {
+      "id": "yt:wfjx1zvqm00",
+      "source": "youtube",
+      "videoId": "wfjx1zvqm00",
+      "url": "https://www.youtube.com/watch?v=wfjx1zvqm00",
+      "title": "Triple G Records invite Main Phase b2b TVSI (DJ Set) | Rinse France",
+      "channel": "Rinse France",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 3527000,
+      "tags": [
+        "main phase",
+        "uk garage"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.059Z"
+    },
+    {
+      "id": "yt:IaEyBYj82bM",
+      "source": "youtube",
+      "videoId": "IaEyBYj82bM",
+      "url": "https://www.youtube.com/watch?v=IaEyBYj82bM",
+      "title": "PARAMIDA | Boiler Room: Amsterdam",
+      "channel": "Boiler Room",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 0,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:8pn9HbdNKMM",
+      "source": "youtube",
+      "videoId": "8pn9HbdNKMM",
+      "url": "https://www.youtube.com/watch?v=8pn9HbdNKMM",
+      "title": "CHALÉ b2b EYCEE | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 3152000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:qQIwNO3wPBk",
+      "source": "youtube",
+      "videoId": "qQIwNO3wPBk",
+      "url": "https://www.youtube.com/watch?v=qQIwNO3wPBk",
+      "title": "PASSION DEEZ | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2978000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:q6V0BAwqIZw",
+      "source": "youtube",
+      "videoId": "q6V0BAwqIZw",
+      "url": "https://www.youtube.com/watch?v=q6V0BAwqIZw",
+      "title": "amz | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2646000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:YN-r-FtJ58U",
+      "source": "youtube",
+      "videoId": "YN-r-FtJ58U",
+      "url": "https://www.youtube.com/watch?v=YN-r-FtJ58U",
+      "title": "dengdeng | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2816000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:Yf9OoDAHopw",
+      "source": "youtube",
+      "videoId": "Yf9OoDAHopw",
+      "url": "https://www.youtube.com/watch?v=Yf9OoDAHopw",
+      "title": "lashanti | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2646000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:R3mi-gyr0S4",
+      "source": "youtube",
+      "videoId": "R3mi-gyr0S4",
+      "url": "https://www.youtube.com/watch?v=R3mi-gyr0S4",
+      "title": "awhlkuhn | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2646000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:U_4L0h1Azns",
+      "source": "youtube",
+      "videoId": "U_4L0h1Azns",
+      "url": "https://www.youtube.com/watch?v=U_4L0h1Azns",
+      "title": "Princess Vineyard | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2928000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:c45g_S-0bBg",
+      "source": "youtube",
+      "videoId": "c45g_S-0bBg",
+      "url": "https://www.youtube.com/watch?v=c45g_S-0bBg",
+      "title": "Rotational | Amsterdam, The Netherlands | Keep Hush Live x Patta",
+      "channel": "Keep Hush",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 3088000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:Oxsjk7AUfeA",
+      "source": "youtube",
+      "videoId": "Oxsjk7AUfeA",
+      "url": "https://www.youtube.com/watch?v=Oxsjk7AUfeA",
+      "title": "What So Not | Mixmag Lab Los Angeles",
+      "channel": "Mixmag",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 5063000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-12-10T20:52:03.058Z"
+    },
+    {
+      "id": "yt:sx8SO2D5a7g",
+      "source": "youtube",
+      "videoId": "sx8SO2D5a7g",
+      "url": "https://www.youtube.com/watch?v=sx8SO2D5a7g",
+      "title": "KISHDEAD | Boiler Room Budapest: WORSHIP",
+      "channel": "Boiler Room",
+      "published": "2026-12-09T20:50:46.479Z",
+      "publishedApprox": true,
+      "durationMs": 3604000,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass",
+        "jungle"
+      ],
+      "firstSeen": "2026-12-08T16:41:30.428Z"
+    },
+    {
+      "id": "yt:ivKjqPeryi4",
+      "source": "youtube",
+      "videoId": "ivKjqPeryi4",
+      "url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+      "title": "WORSHIP | Boiler Room Budapest: WORSHIP",
+      "channel": "Boiler Room",
+      "published": "2026-12-09T20:50:46.479Z",
+      "publishedApprox": true,
+      "durationMs": 4386000,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-12-07T16:58:20.075Z"
+    },
+    {
+      "id": "yt:Iu02OE5arvk",
+      "source": "youtube",
+      "videoId": "Iu02OE5arvk",
+      "url": "https://www.youtube.com/watch?v=Iu02OE5arvk",
+      "title": "Bug | Boiler Room Budapest: WORSHIP",
+      "channel": "Boiler Room",
+      "published": "2026-12-09T20:50:46.478Z",
+      "publishedApprox": true,
+      "durationMs": 3609000,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-12-08T16:41:30.428Z"
+    },
     {
       "id": "yt:edcoiW6D5y8",
       "source": "youtube",
@@ -152,48 +390,13 @@
       "firstSeen": "2026-12-08T16:41:30.429Z"
     },
     {
-      "id": "yt:sx8SO2D5a7g",
-      "source": "youtube",
-      "videoId": "sx8SO2D5a7g",
-      "url": "https://www.youtube.com/watch?v=sx8SO2D5a7g",
-      "title": "KISHDEAD | Boiler Room Budapest: WORSHIP",
-      "channel": "Boiler Room",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3604000,
-      "tags": [
-        "boiler room",
-        "house",
-        "bass",
-        "jungle"
-      ],
-      "firstSeen": "2026-12-08T16:41:30.428Z"
-    },
-    {
-      "id": "yt:Iu02OE5arvk",
-      "source": "youtube",
-      "videoId": "Iu02OE5arvk",
-      "url": "https://www.youtube.com/watch?v=Iu02OE5arvk",
-      "title": "Bug | Boiler Room Budapest: WORSHIP",
-      "channel": "Boiler Room",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3609000,
-      "tags": [
-        "boiler room",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-12-08T16:41:30.428Z"
-    },
-    {
       "id": "yt:Qr6QbzEDAoM",
       "source": "youtube",
       "videoId": "Qr6QbzEDAoM",
       "url": "https://www.youtube.com/watch?v=Qr6QbzEDAoM",
       "title": "Rinse HQ166 | Denis Sulta",
       "channel": "Rinse FM",
-      "published": "2026-12-07T18:55:37.214Z",
+      "published": "2026-12-07T20:50:47.747Z",
       "publishedApprox": true,
       "durationMs": 3668000,
       "tags": [
@@ -204,21 +407,22 @@
       "firstSeen": "2026-12-07T16:58:20.075Z"
     },
     {
-      "id": "yt:ivKjqPeryi4",
+      "id": "yt:9GVVi2EpSGw",
       "source": "youtube",
-      "videoId": "ivKjqPeryi4",
-      "url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-      "title": "WORSHIP | Boiler Room Budapest: WORSHIP",
-      "channel": "Boiler Room",
+      "videoId": "9GVVi2EpSGw",
+      "url": "https://www.youtube.com/watch?v=9GVVi2EpSGw",
+      "title": "Rampa B2B Prospa @ Pacha New York 2026",
+      "channel": "Melodic House & Techno Brooklyn",
       "published": null,
       "publishedApprox": true,
-      "durationMs": 4386000,
+      "durationMs": 2338000,
       "tags": [
-        "boiler room",
+        "prospa",
+        "dance",
         "house",
-        "bass"
+        "techno"
       ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
+      "firstSeen": "2026-12-07T16:58:20.076Z"
     },
     {
       "id": "yt:sqnzuk1C-_M",
@@ -409,7 +613,7 @@
       "url": "https://www.youtube.com/watch?v=LGhDvAhIS7A",
       "title": "Fritz Kalkbrenner | Live at The Saarpolygon",
       "channel": "Mixmag",
-      "published": "2026-12-05T18:55:37.841Z",
+      "published": "2026-12-05T20:50:48.326Z",
       "publishedApprox": true,
       "durationMs": 7081000,
       "tags": [
@@ -517,29 +721,13 @@
       "firstSeen": "2026-12-05T14:20:35.852Z"
     },
     {
-      "id": "yt:Z7v1CwXSSWk",
-      "source": "youtube",
-      "videoId": "Z7v1CwXSSWk",
-      "url": "https://www.youtube.com/watch?v=Z7v1CwXSSWk",
-      "title": "Boxout/WWFM: Fred again..Baalti Kampai KHXDEEJ Lush Lata PARIMAL SHAIS Rasa (Studio Monkey Shoulder)",
-      "channel": "Worldwide FM and 8 more",
-      "published": "2026-12-04T18:56:43.900Z",
-      "publishedApprox": true,
-      "durationMs": 7078000,
-      "tags": [
-        "fred again",
-        "dance"
-      ],
-      "firstSeen": "2026-12-05T14:20:35.852Z"
-    },
-    {
       "id": "yt:fhTnB3pyMR4",
       "source": "youtube",
       "videoId": "fhTnB3pyMR4",
       "url": "https://www.youtube.com/watch?v=fhTnB3pyMR4",
       "title": "MÉTARAPH | Boiler Room: Tbilisi",
       "channel": "Boiler Room",
-      "published": "2026-12-04T18:55:35.967Z",
+      "published": "2026-12-04T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3436000,
       "tags": [
@@ -556,7 +744,7 @@
       "url": "https://www.youtube.com/watch?v=xfJ-NgFsPR0",
       "title": "Rites | Boiler Room: Tbilisi",
       "channel": "Boiler Room",
-      "published": "2026-12-04T18:55:35.967Z",
+      "published": "2026-12-04T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3310000,
       "tags": [
@@ -573,7 +761,7 @@
       "url": "https://www.youtube.com/watch?v=BwRslrQtkQg",
       "title": "Airod | Boiler Room: Tbilisi",
       "channel": "Boiler Room",
-      "published": "2026-12-04T18:55:35.967Z",
+      "published": "2026-12-04T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3504000,
       "tags": [
@@ -591,7 +779,7 @@
       "url": "https://www.youtube.com/watch?v=he8s9JxRRFo",
       "title": "Kotorri | Boiler Room: Tbilisi",
       "channel": "Boiler Room",
-      "published": "2026-12-04T18:55:35.967Z",
+      "published": "2026-12-04T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3561000,
       "tags": [
@@ -600,6 +788,22 @@
         "bass"
       ],
       "firstSeen": "2026-12-04T05:56:50.419Z"
+    },
+    {
+      "id": "yt:Z7v1CwXSSWk",
+      "source": "youtube",
+      "videoId": "Z7v1CwXSSWk",
+      "url": "https://www.youtube.com/watch?v=Z7v1CwXSSWk",
+      "title": "Boxout/WWFM: Fred again..Baalti Kampai KHXDEEJ Lush Lata PARIMAL SHAIS Rasa (Studio Monkey Shoulder)",
+      "channel": "Worldwide FM and 8 more",
+      "published": "2026-12-04T18:56:43.900Z",
+      "publishedApprox": true,
+      "durationMs": 7078000,
+      "tags": [
+        "fred again",
+        "dance"
+      ],
+      "firstSeen": "2026-12-05T14:20:35.852Z"
     },
     {
       "id": "yt:MUDNCPqVj_8",
@@ -715,30 +919,13 @@
       "firstSeen": "2026-12-04T05:56:50.419Z"
     },
     {
-      "id": "yt:NuPqP_GPmYI",
-      "source": "youtube",
-      "videoId": "NuPqP_GPmYI",
-      "url": "https://www.youtube.com/watch?v=NuPqP_GPmYI",
-      "title": "Together For Palestine: Fred again.. and Brian Eno",
-      "channel": "Together For Palestine and 4 more",
-      "published": "2026-12-03T18:56:43.901Z",
-      "publishedApprox": true,
-      "durationMs": 3801000,
-      "tags": [
-        "fred again",
-        "dance",
-        "jungle"
-      ],
-      "firstSeen": "2026-12-09T18:56:53.964Z"
-    },
-    {
       "id": "yt:ecYSMdFFjbk",
       "source": "youtube",
       "videoId": "ecYSMdFFjbk",
       "url": "https://www.youtube.com/watch?v=ecYSMdFFjbk",
       "title": "Cassy's Talking About My Records at The Social Hub Amsterdam",
       "channel": "Mixmag",
-      "published": "2026-12-03T18:55:37.841Z",
+      "published": "2026-12-03T20:50:48.326Z",
       "publishedApprox": true,
       "durationMs": 1647000,
       "tags": [
@@ -755,7 +942,7 @@
       "url": "https://www.youtube.com/watch?v=Cb74XSNMMz0",
       "title": "southstar | Boiler Room: Warsaw",
       "channel": "Boiler Room",
-      "published": "2026-12-03T18:55:35.967Z",
+      "published": "2026-12-03T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3241000,
       "tags": [
@@ -772,7 +959,7 @@
       "url": "https://www.youtube.com/watch?v=LdeurUjKv7A",
       "title": "PETERBLUE | Boiler Room: Warsaw",
       "channel": "Boiler Room",
-      "published": "2026-12-03T18:55:35.967Z",
+      "published": "2026-12-03T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3680000,
       "tags": [
@@ -789,7 +976,7 @@
       "url": "https://www.youtube.com/watch?v=w0Zr2b7KILU",
       "title": "Part Time Killer | Boiler Room: Warsaw",
       "channel": "Boiler Room",
-      "published": "2026-12-03T18:55:35.967Z",
+      "published": "2026-12-03T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3576000,
       "tags": [
@@ -806,7 +993,7 @@
       "url": "https://www.youtube.com/watch?v=zmP8QpmeVKc",
       "title": "dogheadsurigeri | Boiler Room: Warsaw",
       "channel": "Boiler Room",
-      "published": "2026-12-03T18:55:35.967Z",
+      "published": "2026-12-03T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3533000,
       "tags": [
@@ -815,6 +1002,23 @@
         "bass"
       ],
       "firstSeen": "2026-12-03T04:59:47.201Z"
+    },
+    {
+      "id": "yt:NuPqP_GPmYI",
+      "source": "youtube",
+      "videoId": "NuPqP_GPmYI",
+      "url": "https://www.youtube.com/watch?v=NuPqP_GPmYI",
+      "title": "Together For Palestine: Fred again.. and Brian Eno",
+      "channel": "Together For Palestine and 4 more",
+      "published": "2026-12-03T18:56:43.901Z",
+      "publishedApprox": true,
+      "durationMs": 3801000,
+      "tags": [
+        "fred again",
+        "dance",
+        "jungle"
+      ],
+      "firstSeen": "2026-12-09T18:56:53.964Z"
     },
     {
       "id": "yt:KS6KPNusfFQ",
@@ -1017,7 +1221,7 @@
       "url": "https://www.youtube.com/watch?v=QwSONyPByQY",
       "title": "Risa Taniguchi | Boiler Room: Tokyo",
       "channel": "Boiler Room",
-      "published": "2026-12-02T18:55:35.967Z",
+      "published": "2026-12-02T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3762000,
       "tags": [
@@ -1034,7 +1238,7 @@
       "url": "https://www.youtube.com/watch?v=DscrMZpXKRo",
       "title": "ECEC | Boiler Room: Tokyo",
       "channel": "Boiler Room",
-      "published": "2026-12-02T18:55:35.967Z",
+      "published": "2026-12-02T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 2781000,
       "tags": [
@@ -1051,7 +1255,7 @@
       "url": "https://www.youtube.com/watch?v=DrEzYICZtuI",
       "title": "EVE | Boiler Room: Tokyo",
       "channel": "Boiler Room",
-      "published": "2026-12-02T18:55:35.967Z",
+      "published": "2026-12-02T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 2884000,
       "tags": [
@@ -1068,7 +1272,7 @@
       "url": "https://www.youtube.com/watch?v=W5qSRfKqH0k",
       "title": "Tamanaramen | Boiler Room: Tokyo",
       "channel": "Boiler Room",
-      "published": "2026-12-02T18:55:35.967Z",
+      "published": "2026-12-02T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3206000,
       "tags": [
@@ -1495,7 +1699,7 @@
       "url": "https://www.youtube.com/watch?v=6ood9DX_Tqw",
       "title": "Oppidan | Madrid | Antidoto x Burn Energy Tour x Mixmag",
       "channel": "Mixmag",
-      "published": "2026-12-01T18:55:37.841Z",
+      "published": "2026-12-01T20:50:48.326Z",
       "publishedApprox": true,
       "durationMs": 5337000,
       "tags": [
@@ -1512,7 +1716,7 @@
       "url": "https://www.youtube.com/watch?v=wayi4qXYS8o",
       "title": "CHERCHES | Vienna, Austria | Keep Hush Live x PARK IT HERE",
       "channel": "Keep Hush",
-      "published": "2026-12-01T18:55:36.560Z",
+      "published": "2026-12-01T20:50:47.092Z",
       "publishedApprox": true,
       "durationMs": 6480000,
       "tags": [
@@ -1529,7 +1733,7 @@
       "url": "https://www.youtube.com/watch?v=NpOP064IGBk",
       "title": "Interplanetary Criminal - Live from Circoloco DC-10 Ibiza (31.08.2026 Main Room)",
       "channel": "CIRCOLOCO",
-      "published": "2026-11-30T18:56:05.483Z",
+      "published": "2026-11-30T20:51:14.535Z",
       "publishedApprox": true,
       "durationMs": 6892000,
       "tags": [
@@ -1545,7 +1749,7 @@
       "url": "https://www.youtube.com/watch?v=5kFUSf3fWUI",
       "title": "Rinse HQ165 | BRONKA",
       "channel": "Rinse FM",
-      "published": "2026-11-30T18:55:37.214Z",
+      "published": "2026-11-30T20:50:47.747Z",
       "publishedApprox": true,
       "durationMs": 3603000,
       "tags": [
@@ -2159,7 +2363,7 @@
       "url": "https://www.youtube.com/watch?v=N_BgQ9jXHhc",
       "title": "Not Every DJ Gets to Experience F1 in Las Vegas",
       "channel": "Josh Baker",
-      "published": "2026-11-29T16:40:19.053Z",
+      "published": "2026-11-29T20:50:51.419Z",
       "publishedApprox": true,
       "durationMs": 1274000,
       "tags": [
@@ -3304,31 +3508,13 @@
       "firstSeen": "2026-11-28T14:11:12.970Z"
     },
     {
-      "id": "yt:9GVVi2EpSGw",
-      "source": "youtube",
-      "videoId": "9GVVi2EpSGw",
-      "url": "https://www.youtube.com/watch?v=9GVVi2EpSGw",
-      "title": "Rampa B2B Prospa @ Pacha New York 2026",
-      "channel": "Melodic House & Techno Brooklyn",
-      "published": "2026-11-27T18:56:49.557Z",
-      "publishedApprox": true,
-      "durationMs": 2338000,
-      "tags": [
-        "prospa",
-        "dance",
-        "house",
-        "techno"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.076Z"
-    },
-    {
       "id": "yt:ZMp18QNruDU",
       "source": "youtube",
       "videoId": "ZMp18QNruDU",
       "url": "https://www.youtube.com/watch?v=ZMp18QNruDU",
       "title": "horsegiirL | Madrid | Antidoto x Burn Energy Tour x Mixmag",
       "channel": "Mixmag",
-      "published": "2026-11-27T18:55:37.841Z",
+      "published": "2026-11-27T20:50:48.326Z",
       "publishedApprox": true,
       "durationMs": 3419000,
       "tags": [
@@ -3345,7 +3531,7 @@
       "url": "https://www.youtube.com/watch?v=obKEphN9qSA",
       "title": "Daisybelle | Boiler Room London: Jayda G",
       "channel": "Boiler Room",
-      "published": "2026-11-27T18:55:35.967Z",
+      "published": "2026-11-27T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3491000,
       "tags": [
@@ -3362,7 +3548,7 @@
       "url": "https://www.youtube.com/watch?v=3fR-Qe-5jmI",
       "title": "Jayda G | Boiler Room London: Jayda G",
       "channel": "Boiler Room",
-      "published": "2026-11-27T18:55:35.967Z",
+      "published": "2026-11-27T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 4020000,
       "tags": [
@@ -3379,7 +3565,7 @@
       "url": "https://www.youtube.com/watch?v=Y99RkzXDyTU",
       "title": "Joshua James | Boiler Room London: Jayda G",
       "channel": "Boiler Room",
-      "published": "2026-11-27T18:55:35.967Z",
+      "published": "2026-11-27T20:50:46.479Z",
       "publishedApprox": true,
       "durationMs": 3540000,
       "tags": [
@@ -3943,29 +4129,13 @@
       "firstSeen": "2026-11-27T15:03:10.946Z"
     },
     {
-      "id": "yt:m4Uz5ovFXyw",
-      "source": "youtube",
-      "videoId": "m4Uz5ovFXyw",
-      "url": "https://www.youtube.com/watch?v=m4Uz5ovFXyw",
-      "title": "Conducta b2b Swisha hawaii 360 set(4k)",
-      "channel": "Lord nanakuli",
-      "published": "2026-11-27T14:23:20.136Z",
-      "publishedApprox": true,
-      "durationMs": 7178000,
-      "tags": [
-        "conducta",
-        "uk garage"
-      ],
-      "firstSeen": "2026-12-06T14:24:03.588Z"
-    },
-    {
       "id": "yt:WdPqI1lAtFA",
       "source": "youtube",
       "videoId": "WdPqI1lAtFA",
       "url": "https://www.youtube.com/watch?v=WdPqI1lAtFA",
       "title": "Champion | Vienna, Austria | Keep Hush Live x PARK IT HERE",
       "channel": "Keep Hush",
-      "published": "2026-11-26T18:55:36.560Z",
+      "published": null,
       "publishedApprox": true,
       "durationMs": 3723000,
       "tags": [
@@ -3982,7 +4152,7 @@
       "url": "https://www.youtube.com/watch?v=5w5iFCv0XoM",
       "title": "COBRA | Vienna, Austria | Keep Hush Live x PARK IT HERE",
       "channel": "Keep Hush",
-      "published": "2026-11-26T18:55:36.560Z",
+      "published": null,
       "publishedApprox": true,
       "durationMs": 7128000,
       "tags": [
@@ -3999,7 +4169,7 @@
       "url": "https://www.youtube.com/watch?v=bKaE3UsO6iM",
       "title": "Paul Mile | Vienna, Austria | Keep Hush Live x PARK IT HERE",
       "channel": "Keep Hush",
-      "published": "2026-11-26T18:55:36.560Z",
+      "published": null,
       "publishedApprox": true,
       "durationMs": 6985000,
       "tags": [
@@ -4010,38 +4180,20 @@
       "firstSeen": "2026-11-27T15:03:10.946Z"
     },
     {
-      "id": "yt:y4A6G6wPmhg",
+      "id": "yt:m4Uz5ovFXyw",
       "source": "youtube",
-      "videoId": "y4A6G6wPmhg",
-      "url": "https://www.youtube.com/watch?v=y4A6G6wPmhg",
-      "title": "Shinichi Osawa | Boiler Room: Tokyo",
-      "channel": "Boiler Room",
-      "published": "2026-11-26T18:55:35.967Z",
+      "videoId": "m4Uz5ovFXyw",
+      "url": "https://www.youtube.com/watch?v=m4Uz5ovFXyw",
+      "title": "Conducta b2b Swisha hawaii 360 set(4k)",
+      "channel": "Lord nanakuli",
+      "published": "2026-11-27T14:23:20.136Z",
       "publishedApprox": true,
-      "durationMs": 3618000,
+      "durationMs": 7178000,
       "tags": [
-        "boiler room",
-        "house",
-        "bass"
+        "conducta",
+        "uk garage"
       ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:BcBg0XtERGo",
-      "source": "youtube",
-      "videoId": "BcBg0XtERGo",
-      "url": "https://www.youtube.com/watch?v=BcBg0XtERGo",
-      "title": "MoEPiKA | Boiler Room: Tokyo",
-      "channel": "Boiler Room",
-      "published": "2026-11-26T18:55:35.967Z",
-      "publishedApprox": true,
-      "durationMs": 2985000,
-      "tags": [
-        "boiler room",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
+      "firstSeen": "2026-12-06T14:24:03.588Z"
     },
     {
       "id": "yt:WhuSeEW4yFo",
@@ -4050,7 +4202,7 @@
       "url": "https://www.youtube.com/watch?v=WhuSeEW4yFo",
       "title": "Channel Tres | Boiler Room x MLB: Las Vegas",
       "channel": "Boiler Room",
-      "published": "2026-11-26T18:55:35.967Z",
+      "published": null,
       "publishedApprox": true,
       "durationMs": 3679000,
       "tags": [
@@ -4707,6 +4859,40 @@
       "firstSeen": "2026-11-25T15:35:43.722Z"
     },
     {
+      "id": "yt:y4A6G6wPmhg",
+      "source": "youtube",
+      "videoId": "y4A6G6wPmhg",
+      "url": "https://www.youtube.com/watch?v=y4A6G6wPmhg",
+      "title": "Shinichi Osawa | Boiler Room: Tokyo",
+      "channel": "Boiler Room",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 3618000,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:BcBg0XtERGo",
+      "source": "youtube",
+      "videoId": "BcBg0XtERGo",
+      "url": "https://www.youtube.com/watch?v=BcBg0XtERGo",
+      "title": "MoEPiKA | Boiler Room: Tokyo",
+      "channel": "Boiler Room",
+      "published": null,
+      "publishedApprox": true,
+      "durationMs": 2985000,
+      "tags": [
+        "boiler room",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
       "id": "yt:4wXflkDTA3w",
       "source": "youtube",
       "videoId": "4wXflkDTA3w",
@@ -4720,23 +4906,6 @@
         "rinse",
         "uk garage",
         "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:S-SGE_Vegy0",
-      "source": "youtube",
-      "videoId": "S-SGE_Vegy0",
-      "url": "https://www.youtube.com/watch?v=S-SGE_Vegy0",
-      "title": "FISHER & CHRIS LAKE PRESENT: UNDER CONSTRUCTION | HEAD TRIP FESTIVAL 2026 [LIVE DJ SET]",
-      "channel": "Techno Tincture",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 4811000,
-      "tags": [
-        "chris lake",
-        "house",
-        "techno"
       ],
       "firstSeen": "2026-11-24T15:52:36.414Z"
     },
@@ -5628,13 +5797,311 @@
       "firstSeen": "2026-11-11T12:43:36.791Z"
     },
     {
+      "id": "yt:lVQctH0RkQE",
+      "source": "youtube",
+      "videoId": "lVQctH0RkQE",
+      "url": "https://www.youtube.com/watch?v=lVQctH0RkQE",
+      "title": "Silva Bumpa @ Roundhouse London 2nd Oct 26",
+      "channel": "Silva Bumpa",
+      "published": "2026-11-10T20:52:01.556Z",
+      "publishedApprox": true,
+      "durationMs": 7160000,
+      "tags": [
+        "silva bumpa",
+        "uk garage",
+        "house"
+      ],
+      "firstSeen": "2026-11-07T11:43:47.354Z"
+    },
+    {
+      "id": "yt:NZIsbLxqbrQ",
+      "source": "youtube",
+      "videoId": "NZIsbLxqbrQ",
+      "url": "https://www.youtube.com/watch?v=NZIsbLxqbrQ",
+      "title": "JOSH BAKER b2b PROSPA b2b KETTEMA - MIX 🔥",
+      "channel": "WHITTON 🎵🎧",
+      "published": "2026-11-10T20:51:58.496Z",
+      "publishedApprox": true,
+      "durationMs": 2281000,
+      "tags": [
+        "prospa",
+        "dance",
+        "josh baker",
+        "house"
+      ],
+      "firstSeen": "2026-10-26T05:06:50.661Z"
+    },
+    {
+      "id": "yt:5rYaiHSnpVI",
+      "source": "youtube",
+      "videoId": "5rYaiHSnpVI",
+      "url": "https://www.youtube.com/watch?v=5rYaiHSnpVI",
+      "title": "Hamdi (DJ Set) @ Niteharts Festival 2026",
+      "channel": "Addison",
+      "published": "2026-11-10T20:51:38.391Z",
+      "publishedApprox": true,
+      "durationMs": 3636000,
+      "tags": [
+        "hamdi",
+        "bass"
+      ],
+      "firstSeen": "2026-10-26T05:06:50.661Z"
+    },
+    {
+      "id": "yt:S-SGE_Vegy0",
+      "source": "youtube",
+      "videoId": "S-SGE_Vegy0",
+      "url": "https://www.youtube.com/watch?v=S-SGE_Vegy0",
+      "title": "FISHER & CHRIS LAKE PRESENT: UNDER CONSTRUCTION | HEAD TRIP FESTIVAL 2026 [LIVE DJ SET]",
+      "channel": "Techno Tincture",
+      "published": "2026-11-10T20:51:32.332Z",
+      "publishedApprox": true,
+      "durationMs": 4811000,
+      "tags": [
+        "chris lake",
+        "house",
+        "techno"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:eVvSgLBlVec",
+      "source": "youtube",
+      "videoId": "eVvSgLBlVec",
+      "url": "https://www.youtube.com/watch?v=eVvSgLBlVec",
+      "title": "FISHER & CHRIS LAKE PRESENT: UNDER CONSTRUCTION LIVE FROM HEAD TRIP FESTIVAL 2026 [FULL SET]",
+      "channel": "FISHER and Chris Lake",
+      "published": "2026-11-10T20:51:32.332Z",
+      "publishedApprox": true,
+      "durationMs": 5013000,
+      "tags": [
+        "chris lake",
+        "house"
+      ],
+      "firstSeen": "2026-10-31T10:56:01.851Z"
+    },
+    {
+      "id": "yt:ea3w8AXOj20",
+      "source": "youtube",
+      "videoId": "ea3w8AXOj20",
+      "url": "https://www.youtube.com/watch?v=ea3w8AXOj20",
+      "title": "Josh Baker at Amnesia pt. I - Radio 1’s Essential Mix - Sunrise set",
+      "channel": "BBC Radio 1 and 3 more",
+      "published": "2026-11-10T20:51:29.185Z",
+      "publishedApprox": true,
+      "durationMs": 10966000,
+      "tags": [
+        "josh baker",
+        "house"
+      ],
+      "firstSeen": "2026-10-26T05:06:50.660Z"
+    },
+    {
+      "id": "yt:ZkouG0BTQt4",
+      "source": "youtube",
+      "videoId": "ZkouG0BTQt4",
+      "url": "https://www.youtube.com/watch?v=ZkouG0BTQt4",
+      "title": "Josh Baker at Amnesia pt. II - Radio 1’s Essential Mix - Sunset set",
+      "channel": "BBC Radio 1 and 2 more",
+      "published": "2026-11-10T20:51:29.185Z",
+      "publishedApprox": true,
+      "durationMs": 5582000,
+      "tags": [
+        "josh baker",
+        "house"
+      ],
+      "firstSeen": "2026-10-31T10:56:01.850Z"
+    },
+    {
+      "id": "yt:bd_p6F8GbbQ",
+      "source": "youtube",
+      "videoId": "bd_p6F8GbbQ",
+      "url": "https://www.youtube.com/watch?v=bd_p6F8GbbQ",
+      "title": "FUSE [LIVE] ➔ Enzo Siragusa B2B Interplanetary Criminal @ FUSE Malta 2026",
+      "channel": "FUSE London and Interplanetary Criminal",
+      "published": "2026-11-10T20:51:14.535Z",
+      "publishedApprox": true,
+      "durationMs": 5186000,
+      "tags": [
+        "interplanetary criminal",
+        "uk garage"
+      ],
+      "firstSeen": "2026-10-26T05:06:50.660Z"
+    },
+    {
+      "id": "yt:3CaaXYpk4zk",
+      "source": "youtube",
+      "videoId": "3CaaXYpk4zk",
+      "url": "https://www.youtube.com/watch?v=3CaaXYpk4zk",
+      "title": "Mochakk B2B Sammy Virji FULL SET | The Loft Amsterdam ADE 2026",
+      "channel": "Mochakk and 2 more",
+      "published": "2026-11-10T20:51:11.749Z",
+      "publishedApprox": true,
+      "durationMs": 7195000,
+      "tags": [
+        "sammy virji",
+        "uk garage"
+      ],
+      "firstSeen": "2026-11-06T12:56:45.364Z"
+    },
+    {
+      "id": "yt:r86DZlSbuHo",
+      "source": "youtube",
+      "videoId": "r86DZlSbuHo",
+      "url": "https://www.youtube.com/watch?v=r86DZlSbuHo",
+      "title": "Sammy Virji – Essential Mix 2024 | BBC Radio 1 | UK Garage & Bassline",
+      "channel": "Garage Tape Packs",
+      "published": "2026-11-10T20:51:09.013Z",
+      "publishedApprox": true,
+      "durationMs": 7219000,
+      "tags": [
+        "sammy virji",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-03T12:47:19.493Z"
+    },
+    {
+      "id": "yt:w0ZbK8E03y4",
+      "source": "youtube",
+      "videoId": "w0ZbK8E03y4",
+      "url": "https://www.youtube.com/watch?v=w0ZbK8E03y4",
+      "title": "Silva Bumpa - Radio 1 Essential Mix",
+      "channel": "JSnap Archives",
+      "published": "2026-11-10T20:51:06.303Z",
+      "publishedApprox": true,
+      "durationMs": 7200000,
+      "tags": [
+        "silva bumpa",
+        "uk garage"
+      ],
+      "firstSeen": "2026-10-26T11:05:58.433Z"
+    },
+    {
+      "id": "yt:2_Xw4A5fvPw",
+      "source": "youtube",
+      "videoId": "2_Xw4A5fvPw",
+      "url": "https://www.youtube.com/watch?v=2_Xw4A5fvPw",
+      "title": "Baalti @ MAKING TIME ♾️ 2026",
+      "channel": "The Lot Radio",
+      "published": "2026-11-10T20:50:49.495Z",
+      "publishedApprox": true,
+      "durationMs": 5320000,
+      "tags": [
+        "the lot radio",
+        "house"
+      ],
+      "firstSeen": "2026-11-10T13:28:24.751Z"
+    },
+    {
+      "id": "yt:Otn9z82v84Q",
+      "source": "youtube",
+      "videoId": "Otn9z82v84Q",
+      "url": "https://www.youtube.com/watch?v=Otn9z82v84Q",
+      "title": "DJ Koolt @TheLotRadio  11-04-2026",
+      "channel": "The Lot Radio",
+      "published": "2026-11-10T20:50:49.495Z",
+      "publishedApprox": true,
+      "durationMs": 3487000,
+      "tags": [
+        "the lot radio",
+        "house"
+      ],
+      "firstSeen": "2026-11-07T11:43:47.354Z"
+    },
+    {
+      "id": "yt:BV1E9N8DG3s",
+      "source": "youtube",
+      "videoId": "BV1E9N8DG3s",
+      "url": "https://www.youtube.com/watch?v=BV1E9N8DG3s",
+      "title": "Eris Drew & Octo Octa as Alchemical Sisters | Mixmag Lab London",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.327Z",
+      "publishedApprox": true,
+      "durationMs": 7016000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:NRjnTx-cTd0",
+      "source": "youtube",
+      "videoId": "NRjnTx-cTd0",
+      "url": "https://www.youtube.com/watch?v=NRjnTx-cTd0",
+      "title": "Bakey | Mixmag Lab London",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.327Z",
+      "publishedApprox": true,
+      "durationMs": 3462000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:Q7x_qRCv5jM",
+      "source": "youtube",
+      "videoId": "Q7x_qRCv5jM",
+      "url": "https://www.youtube.com/watch?v=Q7x_qRCv5jM",
+      "title": "Michelle Manetti | Mixmag Lab London",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.327Z",
+      "publishedApprox": true,
+      "durationMs": 3585000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-10-28T11:20:33.310Z"
+    },
+    {
+      "id": "yt:CZc5Fz54dXc",
+      "source": "youtube",
+      "videoId": "CZc5Fz54dXc",
+      "url": "https://www.youtube.com/watch?v=CZc5Fz54dXc",
+      "title": "MPH | Mixmag Lab London",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.327Z",
+      "publishedApprox": true,
+      "durationMs": 3631000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-10-27T10:32:50.151Z"
+    },
+    {
+      "id": "yt:35QNQLeDkTk",
+      "source": "youtube",
+      "videoId": "35QNQLeDkTk",
+      "url": "https://www.youtube.com/watch?v=35QNQLeDkTk",
+      "title": "CinCity | Mixmag Lab Amsterdam",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.327Z",
+      "publishedApprox": true,
+      "durationMs": 5929000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-11-04T12:59:34.858Z"
+    },
+    {
       "id": "yt:cjQM_PRiwYM",
       "source": "youtube",
       "videoId": "cjQM_PRiwYM",
       "url": "https://www.youtube.com/watch?v=cjQM_PRiwYM",
       "title": "MADVILLA | Mixmag Lab London",
       "channel": "Mixmag",
-      "published": null,
+      "published": "2026-11-10T20:50:48.326Z",
       "publishedApprox": true,
       "durationMs": 3546000,
       "tags": [
@@ -5645,13 +6112,251 @@
       "firstSeen": "2026-11-11T12:43:36.791Z"
     },
     {
+      "id": "yt:muzLMiGsMS0",
+      "source": "youtube",
+      "videoId": "muzLMiGsMS0",
+      "url": "https://www.youtube.com/watch?v=muzLMiGsMS0",
+      "title": "Kiimi | Mixmag Lab London",
+      "channel": "Mixmag",
+      "published": "2026-11-10T20:50:48.326Z",
+      "publishedApprox": true,
+      "durationMs": 2605000,
+      "tags": [
+        "mixmag",
+        "house",
+        "bass"
+      ],
+      "firstSeen": "2026-12-07T16:58:20.075Z"
+    },
+    {
+      "id": "yt:Or4EVrKjdag",
+      "source": "youtube",
+      "videoId": "Or4EVrKjdag",
+      "url": "https://www.youtube.com/watch?v=Or4EVrKjdag",
+      "title": "G33 with Manga Saint Hilare, Duppy & Razor | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3595000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-10T13:28:24.751Z"
+    },
+    {
+      "id": "yt:1GUABcDEla0",
+      "source": "youtube",
+      "videoId": "1GUABcDEla0",
+      "url": "https://www.youtube.com/watch?v=1GUABcDEla0",
+      "title": "Rinse HQ160 | malix",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3608000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-10T13:28:24.751Z"
+    },
+    {
+      "id": "yt:z1zp6igbDf0",
+      "source": "youtube",
+      "videoId": "z1zp6igbDf0",
+      "url": "https://www.youtube.com/watch?v=z1zp6igbDf0",
+      "title": "Lamsi B2B Yung Singh | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3576000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-06T14:24:03.588Z"
+    },
+    {
+      "id": "yt:m_3qCI-Di1c",
+      "source": "youtube",
+      "videoId": "m_3qCI-Di1c",
+      "url": "https://www.youtube.com/watch?v=m_3qCI-Di1c",
+      "title": "Rinse HQ159 | Ludmila di Pasquale",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3244000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-05T13:12:35.118Z"
+    },
+    {
+      "id": "yt:ZPfD1Q9UiEI",
+      "source": "youtube",
+      "videoId": "ZPfD1Q9UiEI",
+      "url": "https://www.youtube.com/watch?v=ZPfD1Q9UiEI",
+      "title": "Rinse HQ158 | DJ Slugo",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3735000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-02T13:29:38.088Z"
+    },
+    {
+      "id": "yt:kUtl5bEirsA",
+      "source": "youtube",
+      "videoId": "kUtl5bEirsA",
+      "url": "https://www.youtube.com/watch?v=kUtl5bEirsA",
+      "title": "Kibo with Chamber45, N4T & Lil Skag | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 1840000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:MuG5nBpFyTQ",
+      "source": "youtube",
+      "videoId": "MuG5nBpFyTQ",
+      "url": "https://www.youtube.com/watch?v=MuG5nBpFyTQ",
+      "title": "Rinse HQ155 | Rae Sada",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3703000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:TU1wQ3gVABY",
+      "source": "youtube",
+      "videoId": "TU1wQ3gVABY",
+      "url": "https://www.youtube.com/watch?v=TU1wQ3gVABY",
+      "title": "Charles Green B2B Tim Reaper | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3542000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:ffMJU4CvWF0",
+      "source": "youtube",
+      "videoId": "ffMJU4CvWF0",
+      "url": "https://www.youtube.com/watch?v=ffMJU4CvWF0",
+      "title": "Esk with Vic Mensa | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 1989000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:0-vjavJQxR0",
+      "source": "youtube",
+      "videoId": "0-vjavJQxR0",
+      "url": "https://www.youtube.com/watch?v=0-vjavJQxR0",
+      "title": "Mona Yim B2B Bonobo | Rinse FM",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3633000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:B82hRZmgMeg",
+      "source": "youtube",
+      "videoId": "B82hRZmgMeg",
+      "url": "https://www.youtube.com/watch?v=B82hRZmgMeg",
+      "title": "Rinse HQ154 | Club Angel",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3552000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-11-24T15:52:36.414Z"
+    },
+    {
+      "id": "yt:YzOhxlN0Mkg",
+      "source": "youtube",
+      "videoId": "YzOhxlN0Mkg",
+      "url": "https://www.youtube.com/watch?v=YzOhxlN0Mkg",
+      "title": "Rinse HQ156 | Elkka",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3725000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-10-27T10:32:50.151Z"
+    },
+    {
+      "id": "yt:3aPGPxYwNeQ",
+      "source": "youtube",
+      "videoId": "3aPGPxYwNeQ",
+      "url": "https://www.youtube.com/watch?v=3aPGPxYwNeQ",
+      "title": "Rinse HQ157 | BRIDGE",
+      "channel": "Rinse FM",
+      "published": "2026-11-10T20:50:47.747Z",
+      "publishedApprox": true,
+      "durationMs": 3622000,
+      "tags": [
+        "rinse",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-10-28T11:20:33.310Z"
+    },
+    {
       "id": "yt:W9kb6aB4nJ0",
       "source": "youtube",
       "videoId": "W9kb6aB4nJ0",
       "url": "https://www.youtube.com/watch?v=W9kb6aB4nJ0",
       "title": "moimar b2b Bucktooth T | Helsinki, Finland | Keep Hush Live x NOSLEEP",
       "channel": "Keep Hush",
-      "published": null,
+      "published": "2026-11-10T20:50:47.092Z",
       "publishedApprox": true,
       "durationMs": 3590000,
       "tags": [
@@ -5668,7 +6373,7 @@
       "url": "https://www.youtube.com/watch?v=vQ4UdcBbS0Y",
       "title": "Joseysradios | Helsinki, Finland | Keep Hush Live x NOSLEEP",
       "channel": "Keep Hush",
-      "published": null,
+      "published": "2026-11-10T20:50:47.092Z",
       "publishedApprox": true,
       "durationMs": 3660000,
       "tags": [
@@ -5685,7 +6390,7 @@
       "url": "https://www.youtube.com/watch?v=MVO0L2abgSQ",
       "title": "sala | Helsinki, Finland | Keep Hush Live x NOSLEEP",
       "channel": "Keep Hush",
-      "published": null,
+      "published": "2026-11-10T20:50:47.092Z",
       "publishedApprox": true,
       "durationMs": 3604000,
       "tags": [
@@ -5702,7 +6407,7 @@
       "url": "https://www.youtube.com/watch?v=C_sCPTJAOHM",
       "title": "Saint Nia b2b Kofu | Helsinki, Finland | Keep Hush Live x NOSLEEP",
       "channel": "Keep Hush",
-      "published": null,
+      "published": "2026-11-10T20:50:47.092Z",
       "publishedApprox": true,
       "durationMs": 3357000,
       "tags": [
@@ -5711,6 +6416,40 @@
         "bass"
       ],
       "firstSeen": "2026-11-11T12:43:36.791Z"
+    },
+    {
+      "id": "yt:dF8kfirsZYE",
+      "source": "youtube",
+      "videoId": "dF8kfirsZYE",
+      "url": "https://www.youtube.com/watch?v=dF8kfirsZYE",
+      "title": "Juiint | Bangkok, Thailand | Keep Hush Live x Blaq Lyte",
+      "channel": "Keep Hush",
+      "published": "2026-11-10T20:50:47.092Z",
+      "publishedApprox": true,
+      "durationMs": 3444000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-07T16:58:20.075Z"
+    },
+    {
+      "id": "yt:u1G6tc2KrN4",
+      "source": "youtube",
+      "videoId": "u1G6tc2KrN4",
+      "url": "https://www.youtube.com/watch?v=u1G6tc2KrN4",
+      "title": "DJ KADE | Bangkok, Thailand | Keep Hush Live x Blaq Lyte",
+      "channel": "Keep Hush",
+      "published": "2026-11-10T20:50:47.092Z",
+      "publishedApprox": true,
+      "durationMs": 3374000,
+      "tags": [
+        "keep hush",
+        "uk garage",
+        "bass"
+      ],
+      "firstSeen": "2026-12-07T16:58:20.075Z"
     },
     {
       "id": "yt:qH05U5NXqwo",
@@ -5763,507 +6502,6 @@
       "firstSeen": "2026-11-10T13:28:24.752Z"
     },
     {
-      "id": "yt:Or4EVrKjdag",
-      "source": "youtube",
-      "videoId": "Or4EVrKjdag",
-      "url": "https://www.youtube.com/watch?v=Or4EVrKjdag",
-      "title": "G33 with Manga Saint Hilare, Duppy & Razor | Rinse FM",
-      "channel": "Rinse FM",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3595000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-10T13:28:24.751Z"
-    },
-    {
-      "id": "yt:2_Xw4A5fvPw",
-      "source": "youtube",
-      "videoId": "2_Xw4A5fvPw",
-      "url": "https://www.youtube.com/watch?v=2_Xw4A5fvPw",
-      "title": "Baalti @ MAKING TIME ♾️ 2026",
-      "channel": "The Lot Radio",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 5320000,
-      "tags": [
-        "the lot radio",
-        "house"
-      ],
-      "firstSeen": "2026-11-10T13:28:24.751Z"
-    },
-    {
-      "id": "yt:lVQctH0RkQE",
-      "source": "youtube",
-      "videoId": "lVQctH0RkQE",
-      "url": "https://www.youtube.com/watch?v=lVQctH0RkQE",
-      "title": "Silva Bumpa @ Roundhouse London 2nd Oct 26",
-      "channel": "Silva Bumpa",
-      "published": "2026-11-09T18:56:52.462Z",
-      "publishedApprox": true,
-      "durationMs": 7160000,
-      "tags": [
-        "silva bumpa",
-        "uk garage",
-        "house"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
-    },
-    {
-      "id": "yt:5rYaiHSnpVI",
-      "source": "youtube",
-      "videoId": "5rYaiHSnpVI",
-      "url": "https://www.youtube.com/watch?v=5rYaiHSnpVI",
-      "title": "Hamdi (DJ Set) @ Niteharts Festival 2026",
-      "channel": "Addison",
-      "published": "2026-11-09T18:56:28.668Z",
-      "publishedApprox": true,
-      "durationMs": 3636000,
-      "tags": [
-        "hamdi",
-        "bass"
-      ],
-      "firstSeen": "2026-10-26T05:06:50.661Z"
-    },
-    {
-      "id": "yt:eVvSgLBlVec",
-      "source": "youtube",
-      "videoId": "eVvSgLBlVec",
-      "url": "https://www.youtube.com/watch?v=eVvSgLBlVec",
-      "title": "FISHER & CHRIS LAKE PRESENT: UNDER CONSTRUCTION LIVE FROM HEAD TRIP FESTIVAL 2026 [FULL SET]",
-      "channel": "FISHER and Chris Lake",
-      "published": "2026-11-09T18:56:22.881Z",
-      "publishedApprox": true,
-      "durationMs": 5013000,
-      "tags": [
-        "chris lake",
-        "house"
-      ],
-      "firstSeen": "2026-10-31T10:56:01.851Z"
-    },
-    {
-      "id": "yt:ea3w8AXOj20",
-      "source": "youtube",
-      "videoId": "ea3w8AXOj20",
-      "url": "https://www.youtube.com/watch?v=ea3w8AXOj20",
-      "title": "Josh Baker at Amnesia pt. I - Radio 1’s Essential Mix - Sunrise set",
-      "channel": "BBC Radio 1 and 3 more",
-      "published": "2026-11-09T18:56:19.672Z",
-      "publishedApprox": true,
-      "durationMs": 10966000,
-      "tags": [
-        "josh baker",
-        "house"
-      ],
-      "firstSeen": "2026-10-26T05:06:50.660Z"
-    },
-    {
-      "id": "yt:ZkouG0BTQt4",
-      "source": "youtube",
-      "videoId": "ZkouG0BTQt4",
-      "url": "https://www.youtube.com/watch?v=ZkouG0BTQt4",
-      "title": "Josh Baker at Amnesia pt. II - Radio 1’s Essential Mix - Sunset set",
-      "channel": "BBC Radio 1 and 2 more",
-      "published": "2026-11-09T18:56:19.672Z",
-      "publishedApprox": true,
-      "durationMs": 5582000,
-      "tags": [
-        "josh baker",
-        "house"
-      ],
-      "firstSeen": "2026-10-31T10:56:01.850Z"
-    },
-    {
-      "id": "yt:bd_p6F8GbbQ",
-      "source": "youtube",
-      "videoId": "bd_p6F8GbbQ",
-      "url": "https://www.youtube.com/watch?v=bd_p6F8GbbQ",
-      "title": "FUSE [LIVE] ➔ Enzo Siragusa B2B Interplanetary Criminal @ FUSE Malta 2026",
-      "channel": "FUSE London and Interplanetary Criminal",
-      "published": "2026-11-09T18:56:05.483Z",
-      "publishedApprox": true,
-      "durationMs": 5186000,
-      "tags": [
-        "interplanetary criminal",
-        "uk garage"
-      ],
-      "firstSeen": "2026-10-26T05:06:50.660Z"
-    },
-    {
-      "id": "yt:3CaaXYpk4zk",
-      "source": "youtube",
-      "videoId": "3CaaXYpk4zk",
-      "url": "https://www.youtube.com/watch?v=3CaaXYpk4zk",
-      "title": "Mochakk B2B Sammy Virji FULL SET | The Loft Amsterdam ADE 2026",
-      "channel": "Mochakk and 2 more",
-      "published": "2026-11-09T18:56:02.508Z",
-      "publishedApprox": true,
-      "durationMs": 7195000,
-      "tags": [
-        "sammy virji",
-        "uk garage"
-      ],
-      "firstSeen": "2026-11-06T12:56:45.364Z"
-    },
-    {
-      "id": "yt:r86DZlSbuHo",
-      "source": "youtube",
-      "videoId": "r86DZlSbuHo",
-      "url": "https://www.youtube.com/watch?v=r86DZlSbuHo",
-      "title": "Sammy Virji – Essential Mix 2024 | BBC Radio 1 | UK Garage & Bassline",
-      "channel": "Garage Tape Packs",
-      "published": "2026-11-09T18:55:59.448Z",
-      "publishedApprox": true,
-      "durationMs": 7219000,
-      "tags": [
-        "sammy virji",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-03T12:47:19.493Z"
-    },
-    {
-      "id": "yt:w0ZbK8E03y4",
-      "source": "youtube",
-      "videoId": "w0ZbK8E03y4",
-      "url": "https://www.youtube.com/watch?v=w0ZbK8E03y4",
-      "title": "Silva Bumpa - Radio 1 Essential Mix",
-      "channel": "JSnap Archives",
-      "published": "2026-11-09T18:55:56.446Z",
-      "publishedApprox": true,
-      "durationMs": 7200000,
-      "tags": [
-        "silva bumpa",
-        "uk garage"
-      ],
-      "firstSeen": "2026-10-26T11:05:58.433Z"
-    },
-    {
-      "id": "yt:Otn9z82v84Q",
-      "source": "youtube",
-      "videoId": "Otn9z82v84Q",
-      "url": "https://www.youtube.com/watch?v=Otn9z82v84Q",
-      "title": "DJ Koolt @TheLotRadio  11-04-2026",
-      "channel": "The Lot Radio",
-      "published": "2026-11-09T18:55:39.059Z",
-      "publishedApprox": true,
-      "durationMs": 3487000,
-      "tags": [
-        "the lot radio",
-        "house"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
-    },
-    {
-      "id": "yt:BV1E9N8DG3s",
-      "source": "youtube",
-      "videoId": "BV1E9N8DG3s",
-      "url": "https://www.youtube.com/watch?v=BV1E9N8DG3s",
-      "title": "Eris Drew & Octo Octa as Alchemical Sisters | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 7016000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:NRjnTx-cTd0",
-      "source": "youtube",
-      "videoId": "NRjnTx-cTd0",
-      "url": "https://www.youtube.com/watch?v=NRjnTx-cTd0",
-      "title": "Bakey | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 3462000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:Q7x_qRCv5jM",
-      "source": "youtube",
-      "videoId": "Q7x_qRCv5jM",
-      "url": "https://www.youtube.com/watch?v=Q7x_qRCv5jM",
-      "title": "Michelle Manetti | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 3585000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-10-28T11:20:33.310Z"
-    },
-    {
-      "id": "yt:CZc5Fz54dXc",
-      "source": "youtube",
-      "videoId": "CZc5Fz54dXc",
-      "url": "https://www.youtube.com/watch?v=CZc5Fz54dXc",
-      "title": "MPH | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 3631000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-10-27T10:32:50.151Z"
-    },
-    {
-      "id": "yt:35QNQLeDkTk",
-      "source": "youtube",
-      "videoId": "35QNQLeDkTk",
-      "url": "https://www.youtube.com/watch?v=35QNQLeDkTk",
-      "title": "CinCity | Mixmag Lab Amsterdam",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 5929000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-11-04T12:59:34.858Z"
-    },
-    {
-      "id": "yt:muzLMiGsMS0",
-      "source": "youtube",
-      "videoId": "muzLMiGsMS0",
-      "url": "https://www.youtube.com/watch?v=muzLMiGsMS0",
-      "title": "Kiimi | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": "2026-11-09T18:55:37.841Z",
-      "publishedApprox": true,
-      "durationMs": 2605000,
-      "tags": [
-        "mixmag",
-        "house",
-        "bass"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
-    },
-    {
-      "id": "yt:1GUABcDEla0",
-      "source": "youtube",
-      "videoId": "1GUABcDEla0",
-      "url": "https://www.youtube.com/watch?v=1GUABcDEla0",
-      "title": "Rinse HQ160 | malix",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3608000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-10T13:28:24.751Z"
-    },
-    {
-      "id": "yt:z1zp6igbDf0",
-      "source": "youtube",
-      "videoId": "z1zp6igbDf0",
-      "url": "https://www.youtube.com/watch?v=z1zp6igbDf0",
-      "title": "Lamsi B2B Yung Singh | Rinse FM",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3576000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-12-06T14:24:03.588Z"
-    },
-    {
-      "id": "yt:m_3qCI-Di1c",
-      "source": "youtube",
-      "videoId": "m_3qCI-Di1c",
-      "url": "https://www.youtube.com/watch?v=m_3qCI-Di1c",
-      "title": "Rinse HQ159 | Ludmila di Pasquale",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3244000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-05T13:12:35.118Z"
-    },
-    {
-      "id": "yt:ZPfD1Q9UiEI",
-      "source": "youtube",
-      "videoId": "ZPfD1Q9UiEI",
-      "url": "https://www.youtube.com/watch?v=ZPfD1Q9UiEI",
-      "title": "Rinse HQ158 | DJ Slugo",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3735000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-02T13:29:38.088Z"
-    },
-    {
-      "id": "yt:kUtl5bEirsA",
-      "source": "youtube",
-      "videoId": "kUtl5bEirsA",
-      "url": "https://www.youtube.com/watch?v=kUtl5bEirsA",
-      "title": "Kibo with Chamber45, N4T & Lil Skag | Rinse FM",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 1840000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:MuG5nBpFyTQ",
-      "source": "youtube",
-      "videoId": "MuG5nBpFyTQ",
-      "url": "https://www.youtube.com/watch?v=MuG5nBpFyTQ",
-      "title": "Rinse HQ155 | Rae Sada",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3703000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:TU1wQ3gVABY",
-      "source": "youtube",
-      "videoId": "TU1wQ3gVABY",
-      "url": "https://www.youtube.com/watch?v=TU1wQ3gVABY",
-      "title": "Charles Green B2B Tim Reaper | Rinse FM",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3542000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:ffMJU4CvWF0",
-      "source": "youtube",
-      "videoId": "ffMJU4CvWF0",
-      "url": "https://www.youtube.com/watch?v=ffMJU4CvWF0",
-      "title": "Esk with Vic Mensa | Rinse FM",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 1989000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:0-vjavJQxR0",
-      "source": "youtube",
-      "videoId": "0-vjavJQxR0",
-      "url": "https://www.youtube.com/watch?v=0-vjavJQxR0",
-      "title": "Mona Yim B2B Bonobo | Rinse FM",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3633000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:B82hRZmgMeg",
-      "source": "youtube",
-      "videoId": "B82hRZmgMeg",
-      "url": "https://www.youtube.com/watch?v=B82hRZmgMeg",
-      "title": "Rinse HQ154 | Club Angel",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3552000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-11-24T15:52:36.414Z"
-    },
-    {
-      "id": "yt:YzOhxlN0Mkg",
-      "source": "youtube",
-      "videoId": "YzOhxlN0Mkg",
-      "url": "https://www.youtube.com/watch?v=YzOhxlN0Mkg",
-      "title": "Rinse HQ156 | Elkka",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3725000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-10-27T10:32:50.151Z"
-    },
-    {
-      "id": "yt:3aPGPxYwNeQ",
-      "source": "youtube",
-      "videoId": "3aPGPxYwNeQ",
-      "url": "https://www.youtube.com/watch?v=3aPGPxYwNeQ",
-      "title": "Rinse HQ157 | BRIDGE",
-      "channel": "Rinse FM",
-      "published": "2026-11-09T18:55:37.214Z",
-      "publishedApprox": true,
-      "durationMs": 3622000,
-      "tags": [
-        "rinse",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-10-28T11:20:33.310Z"
-    },
-    {
       "id": "yt:e3bCWQsuoNA",
       "source": "youtube",
       "videoId": "e3bCWQsuoNA",
@@ -6296,40 +6534,6 @@
         "bass"
       ],
       "firstSeen": "2026-10-28T11:20:33.310Z"
-    },
-    {
-      "id": "yt:dF8kfirsZYE",
-      "source": "youtube",
-      "videoId": "dF8kfirsZYE",
-      "url": "https://www.youtube.com/watch?v=dF8kfirsZYE",
-      "title": "Juiint | Bangkok, Thailand | Keep Hush Live x Blaq Lyte",
-      "channel": "Keep Hush",
-      "published": "2026-11-09T18:55:36.560Z",
-      "publishedApprox": true,
-      "durationMs": 3444000,
-      "tags": [
-        "keep hush",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
-    },
-    {
-      "id": "yt:u1G6tc2KrN4",
-      "source": "youtube",
-      "videoId": "u1G6tc2KrN4",
-      "url": "https://www.youtube.com/watch?v=u1G6tc2KrN4",
-      "title": "DJ KADE | Bangkok, Thailand | Keep Hush Live x Blaq Lyte",
-      "channel": "Keep Hush",
-      "published": "2026-11-09T18:55:36.560Z",
-      "publishedApprox": true,
-      "durationMs": 3374000,
-      "tags": [
-        "keep hush",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
     },
     {
       "id": "yt:hfqvmXxZ1ck",
@@ -6398,203 +6602,6 @@
         "bass"
       ],
       "firstSeen": "2026-12-07T16:58:20.075Z"
-    },
-    {
-      "id": "yt:cYlwzMRw9eg",
-      "source": "youtube",
-      "videoId": "cYlwzMRw9eg",
-      "url": "https://www.youtube.com/watch?v=cYlwzMRw9eg",
-      "title": "Queen Paramount | Brussels, Belgium | Keep Hush Live x BREAXX",
-      "channel": "Keep Hush",
-      "published": "2026-11-09T18:55:36.560Z",
-      "publishedApprox": true,
-      "durationMs": 3402000,
-      "tags": [
-        "keep hush",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
-    },
-    {
-      "id": "yt:6HGYxNGgggY",
-      "source": "youtube",
-      "videoId": "6HGYxNGgggY",
-      "url": "https://www.youtube.com/watch?v=6HGYxNGgggY",
-      "title": "KŌMA | Brussels, Belgium | Keep Hush Live x BREAXX",
-      "channel": "Keep Hush",
-      "published": "2026-11-09T18:55:36.560Z",
-      "publishedApprox": true,
-      "durationMs": 3525000,
-      "tags": [
-        "keep hush",
-        "uk garage",
-        "bass"
-      ],
-      "firstSeen": "2026-12-07T16:58:20.075Z"
-    },
-    {
-      "id": "yt:k-0OrOuFA6o",
-      "source": "youtube",
-      "videoId": "k-0OrOuFA6o",
-      "url": "https://www.youtube.com/watch?v=k-0OrOuFA6o",
-      "title": "HAMDI (FULL SET) - LIVE @ HARD SUMMER 24",
-      "channel": "Free Smoke ",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3497000,
-      "tags": [
-        "hamdi",
-        "bass"
-      ],
-      "firstSeen": "2026-11-09T13:53:19.911Z"
-    },
-    {
-      "id": "yt:f8mXJD2lB5M",
-      "source": "youtube",
-      "videoId": "f8mXJD2lB5M",
-      "url": "https://www.youtube.com/watch?v=f8mXJD2lB5M",
-      "title": "Barry Can't Swim b2b Laurence Guy - Live from the Village",
-      "channel": "Lost Village",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 5282000,
-      "tags": [
-        "barry cant swim",
-        "house"
-      ],
-      "firstSeen": "2026-11-09T13:53:19.911Z"
-    },
-    {
-      "id": "yt:NZIsbLxqbrQ",
-      "source": "youtube",
-      "videoId": "NZIsbLxqbrQ",
-      "url": "https://www.youtube.com/watch?v=NZIsbLxqbrQ",
-      "title": "JOSH BAKER b2b PROSPA b2b KETTEMA - MIX 🔥",
-      "channel": "WHITTON 🎵🎧",
-      "published": "2026-11-08T16:41:25.890Z",
-      "publishedApprox": true,
-      "durationMs": 2281000,
-      "tags": [
-        "prospa",
-        "dance",
-        "josh baker",
-        "house"
-      ],
-      "firstSeen": "2026-10-26T05:06:50.661Z"
-    },
-    {
-      "id": "yt:Brw_nOHZuMI",
-      "source": "youtube",
-      "videoId": "Brw_nOHZuMI",
-      "url": "https://www.youtube.com/watch?v=Brw_nOHZuMI",
-      "title": "Sammy Virji's Radio 1 Residency - Next up with Hans Glader",
-      "channel": "Something Unimportant",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 7182000,
-      "tags": [
-        "sammy virji",
-        "uk garage"
-      ],
-      "firstSeen": "2026-11-08T11:56:18.003Z"
-    },
-    {
-      "id": "yt:g3Btr8uMk-g",
-      "source": "youtube",
-      "videoId": "g3Btr8uMk-g",
-      "url": "https://www.youtube.com/watch?v=g3Btr8uMk-g",
-      "title": "Ewan McVicar Pumping House DJ Set Live From DJ Mag HQ",
-      "channel": "DJ Mag",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3666000,
-      "tags": [
-        "ewan mcvicar",
-        "house"
-      ],
-      "firstSeen": "2026-11-08T11:56:18.003Z"
-    },
-    {
-      "id": "yt:ZjRTmeJVo9o",
-      "source": "youtube",
-      "videoId": "ZjRTmeJVo9o",
-      "url": "https://www.youtube.com/watch?v=ZjRTmeJVo9o",
-      "title": "SKREAM Alter Ego UK GARAGE set",
-      "channel": "Mixmag",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 3848000,
-      "tags": [
-        "skream",
-        "bass",
-        "uk garage"
-      ],
-      "firstSeen": "2026-11-08T11:56:18.003Z"
-    },
-    {
-      "id": "yt:04M1VIJV-cc",
-      "source": "youtube",
-      "videoId": "04M1VIJV-cc",
-      "url": "https://www.youtube.com/watch?v=04M1VIJV-cc",
-      "title": "KETTAMA b2b VTSS | Glitch Festival 2025",
-      "channel": "Glitch Festival and 2 more",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 5477000,
-      "tags": [
-        "kettama",
-        "house"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
-    },
-    {
-      "id": "yt:graKtuKgDZ4",
-      "source": "youtube",
-      "videoId": "graKtuKgDZ4",
-      "url": "https://www.youtube.com/watch?v=graKtuKgDZ4",
-      "title": "Kettama | Mixmag Lab London",
-      "channel": "Mixmag",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 4076000,
-      "tags": [
-        "kettama",
-        "house"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
-    },
-    {
-      "id": "yt:sLid2sKYjlw",
-      "source": "youtube",
-      "videoId": "sLid2sKYjlw",
-      "url": "https://www.youtube.com/watch?v=sLid2sKYjlw",
-      "title": "THE ONE AND ONLY, MPH, IS BACK! | STUDIO SESSIONS LIVE",
-      "channel": "Chris Lake",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 27624000,
-      "tags": [
-        "chris lake",
-        "house"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
-    },
-    {
-      "id": "yt:baxOzJW6K1s",
-      "source": "youtube",
-      "videoId": "baxOzJW6K1s",
-      "url": "https://www.youtube.com/watch?v=baxOzJW6K1s",
-      "title": "secret life at the coliseum (Los Angeles, 12th June 2024)",
-      "channel": "Fred again . .",
-      "published": null,
-      "publishedApprox": true,
-      "durationMs": 2957000,
-      "tags": [
-        "fred again",
-        "dance"
-      ],
-      "firstSeen": "2026-11-07T11:43:47.354Z"
     }
   ]
 }
